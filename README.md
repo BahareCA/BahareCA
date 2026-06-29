@@ -29,7 +29,7 @@ I hold an **MSc in Artificial Intelligence** from FAU Erlangen-Nürnberg, and I 
 
 <!--  Replace these as you publish each flagship project (Weeks 2–3 of the plan).
   Keep 4–6 of your strongest, and pin them on your profile.-->
---
+
 | Project | What it shows |
 |---|---|
 | [FAUhalma Game Agent](https://github.com/BahareCA/Chinese-checkers-AI-Project) | Game-playing AI — minimax with alpha-beta pruning, 2- & 3-player, plays on a competition server |
