@@ -21,22 +21,21 @@ I hold an **MSc in Artificial Intelligence** from FAU Erlangen-Nürnberg, and I 
 
 **Software Engineering**
 `C#` · `ASP.NET Core` · `REST APIs` · `SOLID`
-<!--
+
 ---
 
 ### Featured projects
 
 
-  Replace these as you publish each flagship project (Weeks 2–3 of the plan).
-  Keep 4–6 of your strongest, and pin them on your profile.
+<!--  Replace these as you publish each flagship project (Weeks 2–3 of the plan).
+  Keep 4–6 of your strongest, and pin them on your profile.-->
 --
 | Project | What it shows |
 |---|---|
-| 🔜 *SQL → Power BI dashboard* | End-to-end BI: data modeling, SQL, and a documented dashboard |
-| 🔜 *LLM assistant (RAG / data Q&A)* | Practical AI integration with the OpenAI/Anthropic API |
-| 🔜 *MSc thesis case study* | UX research & data-driven product improvement (QDAcity) |
-| [Vacuum Cleaner AI](https://github.com/BahareCA/Vacuum-cleaner-AI-Project) | Search-based AI agent fundamentals (Python) |
--->
+| [FAUhalma Game Agent](https://github.com/BahareCA/Chinese-checkers-AI-Project) | Game-playing AI — minimax with alpha-beta pruning, 2- & 3-player, plays on a competition server |
+| [Train Journey Planner](https://github.com/BahareCA/Train-connection-AI-Project) | Dijkstra route search over a railway timetable, optimising for distance, stops, price, or arrival time |
+| [Vacuum Cleaner Agent](https://github.com/BahareCA/Vacuum-cleaner-AI-Project) | Grid-world search agent (DFS with backtracking) that both plans and verifies cleaning routes |
+
 
 ---
 
