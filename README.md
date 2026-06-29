@@ -21,12 +21,12 @@ I hold an **MSc in Artificial Intelligence** from FAU Erlangen-Nürnberg, and I 
 
 **Software Engineering**
 `C#` · `ASP.NET Core` · `REST APIs` · `SOLID`
-
+<!--
 ---
 
 ### Featured projects
 
-<!--
+
   Replace these as you publish each flagship project (Weeks 2–3 of the plan).
   Keep 4–6 of your strongest, and pin them on your profile.
 --
@@ -36,7 +36,7 @@ I hold an **MSc in Artificial Intelligence** from FAU Erlangen-Nürnberg, and I 
 | 🔜 *LLM assistant (RAG / data Q&A)* | Practical AI integration with the OpenAI/Anthropic API |
 | 🔜 *MSc thesis case study* | UX research & data-driven product improvement (QDAcity) |
 | [Vacuum Cleaner AI](https://github.com/BahareCA/Vacuum-cleaner-AI-Project) | Search-based AI agent fundamentals (Python) |
->
+-->
 
 ---
 
